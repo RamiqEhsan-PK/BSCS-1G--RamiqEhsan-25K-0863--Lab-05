@@ -20,6 +20,8 @@ int main(){
 					case 2:
 							printf("You have chosen Mechanical.\nYour subjects are Calculus and Physics");
 					break;
+
+					default: printf("Invalid input");
 				}
 		break;
 		
@@ -36,6 +38,7 @@ int main(){
 					case 2:
 						printf("You have chosen DSA.\nYour subject is Biology");	
 					break;
+					default: printf("Invalid input")
 					
 				}
 		break;
@@ -47,3 +50,4 @@ int main(){
 
 return 0;
 }
+
